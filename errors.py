@@ -1,0 +1,1 @@
+class CompileError(Exception): pass

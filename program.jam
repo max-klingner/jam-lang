@@ -1,0 +1,8 @@
+a : 20
+b : 16
+
+while (a != b)
+	if (a > b)
+		a : a - b
+	if (a <= b)
+		b : b - a
